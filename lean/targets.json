@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261225-000759-000B-NondecreasingDifferencesOfTwoColourRamseyNumbers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "958f6dcf54834a3306198383c4777ad7218dc7c36a00e2befe7eff7c9c63d4ca",
+      "source": {
+        "revision": "adfae897b6720131f742954673a7a511ca46737b",
+        "path": "README.md",
+        "sha256": "d5a6a09f166a45f9863b423914be96233015ba32206461e0f9a2e02e1765a2a7",
+        "authors": [
+          "X. Li"
+        ],
+        "locator": "MathOverflow question 500021, revision one, sole paragraph, second sentence",
+        "prior_credit": "X. Li posed the question. The Formal Conjectures Authors supply the referenced Lean definition of the classical Ramsey number."
+      },
+      "reading": {
+        "en": {
+          "statement": "For integers $3\\le a\\le b\\le t-1$, does the inequality $$R(a,t)-R(a-1,t)\\le R(b+1,t)-R(b,t)$$ always hold?",
+          "title": "Are successive differences of two-colour Ramsey numbers nondecreasing up to the diagonal?",
+          "value": "A positive answer would give discrete convexity along each row up to and including the diagonal."
+        },
+        "zh": {
+          "statement": "对满足 $3\\le a\\le b\\le t-1$ 的整数，是否总有 $$R(a,t)-R(a-1,t)\\le R(b+1,t)-R(b,t)$$？",
+          "title": "固定第二个参数时，双色拉姆齐数的相邻差是否一路单调不减直到对角线？",
+          "value": "肯定的答案将说明固定第二个参数所得的数列在直到对角线的范围内具有离散凸性。"
+        }
+      }
+    }
+  }
 }
