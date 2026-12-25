@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "3\\leq a\\leq b\\leq t-1",
+      "id": "range",
+      "lean_fragment": "∀ a b t : ℕ, 3 ≤ a → a ≤ b → b ≤ t - 1 →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "R(a,t)-R(a-1,t)",
+      "id": "first",
+      "lean_fragment": "(liTwoColourRamsey a t : ℤ) - liTwoColourRamsey (a - 1) t",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\leq R(b+1,t)",
+      "id": "weak",
+      "lean_fragment": "≤\n      (liTwoColourRamsey (b + 1) t : ℤ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "R(b+1,t)-R(b,t)",
+      "id": "second",
+      "lean_fragment": "(liTwoColourRamsey (b + 1) t : ℤ) - liTwoColourRamsey b t",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-adfae897b6720131f742954673a7a511ca46737b",
+  "reading": {
+    "en": {
+      "contribution": "The question compares individual increments at finite indices. It includes consecutive steps and reaches the diagonal in the last allowed step.",
+      "credit": "X. Li posed the question. The Formal Conjectures Authors supply the referenced Lean definition of the classical Ramsey number.",
+      "motivation": "Fix the size of the blue clique and increase the red target one vertex at a time. Does each step cost at least as many extra vertices as every earlier step, up to the point where the two targets agree?",
+      "statement": "For integers $3\\le a\\le b\\le t-1$, does the inequality $$R(a,t)-R(a-1,t)\\le R(b+1,t)-R(b,t)$$ always hold?",
+      "title": "Are successive differences of two-colour Ramsey numbers nondecreasing up to the diagonal?"
+    },
+    "zh": {
+      "contribution": "原问逐一比较有限下标处的增量，既包括紧邻的两步，也包括最后一步恰好到达对角线的情形。",
+      "credit": "问题由 X. Li 提出。文中引用的经典拉姆齐数定义来自 Formal Conjectures 项目的作者。",
+      "motivation": "保持蓝色团的大小不变，每次把红色团的目标增加一个顶点。为了保证出现所需的单色团，每一步需要额外增加的顶点数是否至少与之前每一步一样多？",
+      "statement": "对满足 $3\\le a\\le b\\le t-1$ 的整数，是否总有 $$R(a,t)-R(a-1,t)\\le R(b+1,t)-R(b,t)$$？",
+      "title": "固定第二个参数时，双色拉姆齐数的相邻差是否一路单调不减直到对角线？"
+    }
+  },
+  "repository": "lean4human/L4H-20261225-000759-000B-NondecreasingDifferencesOfTwoColourRamseyNumbers",
+  "review_scope": {
+    "boundary_cases": "Equality of a and b compares adjacent increments. For b equal to t minus one, the last term with first argument b plus one is on the diagonal. The two subtractions of Ramsey numbers take place in the integers.",
+    "correspondence": {
+      "conclusion": "At fixed second argument, the increment ending at a is at most the increment beginning at b.",
+      "correspondence": "The least order with a red clique of size s or a blue clique of size t in every colouring is the infimum of the qualifying natural numbers. The target uses separate witnesses for the two possible clique sizes. Bounds on the indices ensure natural subtraction agrees with integer subtraction on the indices. Casting the Ramsey numbers before taking differences preserves their signed values.",
+      "definitions": "The red graph on the labelled vertices determines the blue graph by complementation. A clique of a specified size in either graph gives the corresponding monochromatic complete graph.",
+      "hypotheses": "For positive integers $s,t$, let $R(s,t)$ be the least natural number $n$ such that every red and blue edge colouring of $K_n$ contains a red $K_s$ or a blue $K_t$. The second argument $t$ is fixed across all four terms.",
+      "reviewer": "site-review-jAz6KK81ram4x595y72C3b452y2Hboh_NoowJpF9VDs",
+      "scope": "The statement covers every admissible finite triple. It includes the last comparison with the diagonal and makes no asymptotic restriction.",
+      "source_statement": "For integers $3\\le a\\le b\\le t-1$, does the inequality $$R(a,t)-R(a-1,t)\\le R(b+1,t)-R(b,t)$$ always hold?"
+    },
+    "dependencies": "Mathlib simple graphs and cliques, the infimum on natural numbers, and integer arithmetic.",
+    "domains": "The indices are natural numbers. The lower and upper bounds force t to be at least four. Every clique size in the question is positive.",
+    "nonvacuity": "The triple with a and b both three and t four is admissible. The finite Ramsey theorem ensures the defining minimum exists for each required pair.",
+    "preparer": "site-publication-adfae897b6720131f742954673a7a511ca46737b",
+    "reviewer": "site-review-jAz6KK81ram4x595y72C3b452y2Hboh_NoowJpF9VDs",
+    "source_sha256": "d5a6a09f166a45f9863b423914be96233015ba32206461e0f9a2e02e1765a2a7",
+    "target_digest": "958f6dcf54834a3306198383c4777ad7218dc7c36a00e2befe7eff7c9c63d4ca"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "X. Li"
+    ],
+    "locator": "MathOverflow question 500021, revision one, sole paragraph, second sentence",
+    "path": "README.md",
+    "prior_credit": "X. Li posed the question. The Formal Conjectures Authors supply the referenced Lean definition of the classical Ramsey number.",
+    "revision": "adfae897b6720131f742954673a7a511ca46737b",
+    "sha256": "d5a6a09f166a45f9863b423914be96233015ba32206461e0f9a2e02e1765a2a7"
+  },
+  "source_digest": "d5a6a09f166a45f9863b423914be96233015ba32206461e0f9a2e02e1765a2a7",
+  "sources": {
+    "README.md": {
+      "sha256": "d5a6a09f166a45f9863b423914be96233015ba32206461e0f9a2e02e1765a2a7"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Combinatorics.SimpleGraph.Clique\nimport Mathlib.Order.Lattice.Nat\n\nnoncomputable def liTwoColourRamsey (s t : ℕ) : ℕ :=\n  sInf {n : ℕ | ∀ G : SimpleGraph (Fin n),\n    (∃ S : Finset (Fin n), S.card = s ∧ G.IsClique (↑S : Set (Fin n))) ∨\n    (∃ T : Finset (Fin n), T.card = t ∧ Gᶜ.IsClique (↑T : Set (Fin n)))}\n\ndef wishpool_target_prop : Prop :=\n  ∀ a b t : ℕ, 3 ≤ a → a ≤ b → b ≤ t - 1 →\n    (liTwoColourRamsey a t : ℤ) - liTwoColourRamsey (a - 1) t ≤\n      (liTwoColourRamsey (b + 1) t : ℤ) - liTwoColourRamsey b t\n",
+    "state": "preparing",
+    "target_digest": "958f6dcf54834a3306198383c4777ad7218dc7c36a00e2befe7eff7c9c63d4ca"
+  },
+  "target_id": "proposition"
+}

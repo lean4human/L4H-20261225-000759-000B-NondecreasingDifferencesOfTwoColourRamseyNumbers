@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At t equal to four the only permitted indices are both three. For smaller t no triple is eligible.",
+      "clause": "range",
+      "conclusion": "Every legal triple is tested, including when the first two indices are equal.",
+      "definitions": "The three comparisons mean the left index starts at three, the middle order is nondecreasing, and b is strictly below t.",
+      "dependencies": "Natural-number order agrees with the source's positive integer index set throughout the legal domain.",
+      "hypotheses": "The lower bound and the order of a and b ensure t is at least four even with natural truncated subtraction.",
+      "nonvacuity": "The triple with a and b both three and t equal to four satisfies each stated premise.",
+      "quantifiers": "The indices a, b and t range over all natural numbers before the three hypotheses are imposed.",
+      "scope_and_credit": "X. Li states the entire range in the second sentence of the first MathOverflow revision.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At the smallest eligible a, the subtracted term has first argument two, which is within the Ramsey definition.",
+      "clause": "first",
+      "conclusion": "The left side is the ordinary integer difference. Both Ramsey values are cast before subtraction.",
+      "definitions": "The two Ramsey numbers concern a clique of order a or its predecessor in the first color and a clique of order t in the second.",
+      "dependencies": "The least Ramsey order is well-defined by finite Ramsey's theorem. Clique in the complement represents the second color.",
+      "hypotheses": "The guard a at least three makes its predecessor at least two and makes natural subtraction an ordinary predecessor.",
+      "nonvacuity": "For both movable indices equal to three, the left side compares the values at first arguments three and two.",
+      "quantifiers": "The left difference changes the first argument only, with t fixed by the outer universal quantifier.",
+      "scope_and_credit": "The fixed second index and consecutive first indices are explicit in X. Li's displayed formula.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At adjacent differences with the same middle index, the comparison is the usual local discrete convexity test.",
+      "clause": "weak",
+      "conclusion": "A pair of equal successive differences would satisfy the conclusion. The target does not strengthen it to strict comparison.",
+      "definitions": "The comparison is between ordinary differences of exact Ramsey numbers. No limit or approximate value appears.",
+      "dependencies": "The use of integer subtraction avoids the definitional ambiguity of truncation in subtraction on natural numbers.",
+      "hypotheses": "The allowed equality of a and b is an index hypothesis and does not require the differences to be equal.",
+      "nonvacuity": "The minimum legal triple compares the difference ending at three with the one ending at four.",
+      "quantifiers": "For each legal triple the two integer differences are compared using the same non-strict relation.",
+      "scope_and_credit": "The displayed non-strict inequality is the relation the original question asks to establish.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At maximum b, the first term on the right is the diagonal Ramsey number with both arguments equal to t.",
+      "clause": "second",
+      "conclusion": "Subtracting the value at b from the value at its successor matches the order of terms on the right.",
+      "definitions": "The right-side first arguments are the successor of b and b itself. Both use the same definition of the Ramsey number.",
+      "dependencies": "The clique model includes all edges and nonedges on the chosen subset through the graph and its complement.",
+      "hypotheses": "The condition b at most the predecessor of t implies the successor is at most t.",
+      "nonvacuity": "When t is four and b is three, its successor equals t and the resulting pair of first arguments is four and three.",
+      "quantifiers": "The right difference keeps t fixed just as the left does, with b allowed anywhere in the specified interval.",
+      "scope_and_credit": "The MathOverflow question compares steps in one fixed Ramsey column. The cited diagonal and triangle growth problems compare different indices.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ef0ab3b73877d3a2a02c594c765d92f321c2b3c30a4f5a436e550fc598ce85b3",
+  "repository": "lean4human/L4H-20261225-000759-000B-NondecreasingDifferencesOfTwoColourRamseyNumbers",
+  "reviewer_operation": "site-review-jAz6KK81ram4x595y72C3b452y2Hboh_NoowJpF9VDs",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The second sentence supplies one complete monotonicity question about consecutive differences. The formal statement holds the second argument fixed, preserves every index bound, and compares ordinary integer differences with the source's non-strict relation.",
+  "source_digest": "d5a6a09f166a45f9863b423914be96233015ba32206461e0f9a2e02e1765a2a7",
+  "target_id": "proposition"
+}
